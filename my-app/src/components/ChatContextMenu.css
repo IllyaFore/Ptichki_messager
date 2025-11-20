@@ -1,0 +1,41 @@
+.chat-context-menu {
+  position: absolute;
+  z-index: 9999;
+  width: 210px;
+  background: var(--bg-menu);
+  backdrop-filter: blur(10px);
+  border-radius: 14px;
+  border: 1px solid var(--border-menu);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  animation: menu-fade-in 0.12s ease-out;
+}
+
+.chat-context-item {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 13px;
+  text-align: left;
+  background: none;
+  border: none;
+  color: var(--text-main);
+  cursor: pointer;
+}
+
+.chat-context-item:hover {
+  background: var(--bg-menu-hover);
+}
+
+.chat-context-item.danger {
+  color: #ef4444;
+}
+
+.chat-context-item.danger:hover {
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.chat-context-divider {
+  height: 1px;
+  background: var(--border-menu);
+  margin: 4px 0;
+}
